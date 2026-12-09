@@ -195,7 +195,7 @@ impl Quilt {
 
     /// Create a new patch: appends `name` to `series` and creates an
     /// empty patch file. Like `quilt new` before editing.
-    pub fn new(&self, name: &str) -> Result<(), QlError> {
+    pub fn create(&self, name: &str) -> Result<(), QlError> {
         validate_name(name)?;
         fs::create_dir_all(&self.patches_dir)?;
         let series_path = self.series_path();
@@ -410,10 +410,10 @@ mod tests {
     }
 
     #[test]
-    fn new_appends_to_series() {
+    fn create_appends_to_series() {
         let (_d, q) = tree();
-        q.new("one.patch").unwrap();
-        q.new("two.patch").unwrap();
+        q.create("one.patch").unwrap();
+        q.create("two.patch").unwrap();
         assert_eq!(q.series().unwrap(), vec!["one.patch", "two.patch"]);
         assert!(q.patches_dir.join("one.patch").exists());
         assert!(q.patches_dir.join("two.patch").exists());
@@ -455,10 +455,10 @@ mod tests {
     #[test]
     fn bad_names_rejected() {
         let (_d, q) = tree();
-        assert!(q.new("../evil").is_err());
-        assert!(q.new("a b.patch").is_err());
-        assert!(q.new("").is_err());
-        assert!(q.new("ok.patch").is_ok());
+        assert!(q.create("../evil").is_err());
+        assert!(q.create("a b.patch").is_err());
+        assert!(q.create("").is_err());
+        assert!(q.create("ok.patch").is_ok());
     }
 
     #[test]

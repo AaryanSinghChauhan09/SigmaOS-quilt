@@ -96,7 +96,7 @@ fn main() -> ExitCode {
                 eprintln!("quilt: new requires a patch name");
                 return ExitCode::from(2);
             };
-            q.new(n).map(|_| format!("{n}\n"))
+            q.create(n).map(|_| format!("{n}\n"))
         }
         "delete" => {
             let Some(n) = rest.first() else {
