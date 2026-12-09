@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~662 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** Rename Quilt::new to create (clippy new_ret_no_self) (2026-12-09)
+- **Last commit:** Add AI-AGENT-STATUS.md (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
