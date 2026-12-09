@@ -1,0 +1,31 @@
+# AGENTS.md — SigmaOS-quilt
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy --all-targets -- -D warnings
+cargo fmt --check
+```
+
+## Rules
+
+- No unsafe code (`#![forbid(unsafe_code)]`).
+- No hardcoded secrets — env vars or secret manager only.
+- GPL-3.0-or-later. SigmaOS identity only; no upstream project references.
+- Single `main` branch; feature branches only for work needing tests.
+- Tests follow AAA pattern.
+- Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
+- NO DEMO & NO STUB — real working code only.
+
+## Component notes
+
+- quilt-compatible patch stack: `patches/series` ordered list,
+  `.pc/series` applied-prefix state, `parse_series` (comments/blanks),
+  `Quilt::{series,applied,top,next,unapplied,push,pop,push_all,pop_all,
+  new,delete,rename,import,missing}` — push/pop shell out to
+  `patch -p1 [--forward] [-R]`, prefix-violation detection, patch-name
+  validation (no `/`, whitespace, `.`/`..`).
+- CLI: series/applied/top/next/push/pop (-a)/new/delete/rename/import/
+  missing; `--root/--patches/--pc` overrides.

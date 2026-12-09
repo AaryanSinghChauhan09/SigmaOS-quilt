@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-quilt"
+tier = 2
+stability = "implemented"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "quilt-compatible patch-series stack manager"
+upstream = []
+
+[contract]
+provides = ["component"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "11 unit tests incl. live patch(1) push/pop cycle; cargo test green"
+next_milestone = "refresh/fold via interdiff, guard scripts, --refresh"

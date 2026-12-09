@@ -1,0 +1,35 @@
+[package]
+name = "sigmaos-quilt"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["SigmaOS Contributors"]
+description = "quilt-compatible patch-series stack manager"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-quilt"
+license = "GPL-3.0-or-later"
+keywords = ["sigmaos", "os", "debian", "quilt", "patches"]
+categories = ["os"]
+publish = false
+
+[lib]
+name = "sigmaos_quilt"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "quilt"
+path = "src/main.rs"
+
+[dependencies]
+
+[dev-dependencies]
+pretty_assertions = "1.4"
+tempfile = "3"
+
+[features]
+default = []
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
