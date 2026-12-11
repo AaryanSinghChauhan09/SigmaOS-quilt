@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~662 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** chore: regenerate agent status (2026-12-09)
-- **Working tree:** clean
+- **Last commit:** Rename Quilt::new to create (clippy new_ret_no_self) (2026-12-09)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
@@ -25,14 +25,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## AI agent rules for future development
 
-Inspired by: quilt (Debian)
-- Study the named open-source counterpart(s) for interface,
-  edge-case, and packaging conventions; adopt what fits SigmaOS
-  identity and record deliberate divergences in the wiki.
-- Debian counterpart: follow Debian packaging and policy
-  conventions where applicable — maintainer-script ordering
-  (preinst/postinst/prerm/postrm), conffile handling,
-  menu/doc registration, and clean upgrade/downgrade paths.
+SigmaOS engineering baseline: SigmaOS engineering conventions.
+
 Fleet-wide rules (apply to every change in this repo):
 
 - SigmaOS-native code and docs only — no upstream project references;
