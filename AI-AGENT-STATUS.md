@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~662 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** Rename Quilt::new to create (clippy new_ret_no_self) (2026-12-09)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs: add current working and connection status (2026-12-12)
+- **Working tree:** clean
 
 ## Connection status
 
