@@ -29,3 +29,7 @@ cargo fmt --check
   validation (no `/`, whitespace, `.`/`..`).
 - CLI: series/applied/top/next/push/pop (-a)/new/delete/rename/import/
   missing; `--root/--patches/--pc` overrides.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-quilt-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
