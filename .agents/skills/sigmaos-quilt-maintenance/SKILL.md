@@ -1,6 +1,6 @@
 ---
 name: sigmaos-quilt-maintenance
-description: Maintain SigmaOS-quilt (system): quilt-compatible patch-series stack manager
+description: "Maintain SigmaOS-quilt (system): quilt-compatible patch-series stack manager"
 ---
 
 # SigmaOS-quilt Maintenance & Parity Skill
