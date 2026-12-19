@@ -7,6 +7,7 @@
 //! via the system `patch` binary and keep `.pc/series` in sync —
 //! the same on-disk contract quilt uses, so series files produced
 //! here are interchangeable with quilt-managed trees.
+// SPDX-License-Identifier: GPL-3.0-or-later
 #![forbid(unsafe_code)]
 
 use std::collections::BTreeSet;
