@@ -8,7 +8,7 @@ description = "quilt-compatible patch-series stack manager"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["quilt", "sigmaos-quilt"]
 depends_on = []
 
 [maturity]
