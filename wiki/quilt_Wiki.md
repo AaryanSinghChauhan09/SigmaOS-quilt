@@ -6,7 +6,7 @@ quilt-compatible patch-series stack manager
 
 SigmaOS-quilt is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** implemented
 
-**Provides:** `component`
+**Provides:** `quilt`, `sigmaos-quilt`
 
 **Depends on:** (none)
 
