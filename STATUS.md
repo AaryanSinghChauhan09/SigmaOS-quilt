@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  component
+- Provides:  `quilt`, `sigmaos-quilt`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
