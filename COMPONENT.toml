@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-quilt"
 tier = 2
-stability = "implemented"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "quilt-compatible patch-series stack manager"
