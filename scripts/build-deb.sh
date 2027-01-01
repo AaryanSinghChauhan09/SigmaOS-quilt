@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: quilt-compatible patch-series stack manager
- quilt-compatible patch-series stack manager
+ SigmaOS component: quilt-compatible patch-series stack manager
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
