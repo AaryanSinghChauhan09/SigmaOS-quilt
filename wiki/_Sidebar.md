@@ -1,6 +1,7 @@
 ## SigmaOS-quilt
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-quilt — Development Plan
 - [quilt_Wiki](quilt_Wiki.md) — SigmaOS-quilt Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-quilt — Regression Matrix
 - [SIGMAOS-QUILT_Wiki](SIGMAOS-QUILT_Wiki.md) — SigmaOS-SigmaOS-quilt Component Wiki
